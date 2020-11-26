@@ -1,7 +1,8 @@
 Here's how you can obtain the program:
 
+## Using a Release
 
-### Docker
+## Using Docker
 
 You can use the pre-built Docker image [florianblume/6dpat](https://hub.docker.com/repository/docker/florianblume/6dpat) and run 6D-PAT by first running
 
@@ -12,6 +13,8 @@ and then
     docker run -ti --rm -e DISPLAY=$DISPLAY -v /tmp/.X11-unix/:/tmp/.X11-unix florianblume/6dpat
 
 I feel like it feels a bit laggy but if you want to try out the program without going through the installation process this is your best shot.
+
+## Building the Program Yourself
 
 ### Including custom-built libraries
 
