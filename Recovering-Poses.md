@@ -1,0 +1,1 @@
+The following instructions will help you to start recovering poses.
