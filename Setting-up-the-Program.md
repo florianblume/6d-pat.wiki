@@ -24,7 +24,11 @@ The JSON data loader expects a `info.json` _in_ the images folder. It has to con
 }
 ```
 
-It can also contain `nearPlane` and `farPlane` which will be set accordingly (or to 50 and 2000 respectively as defaults). Set those on the same level as `"image_filename"` in the example.
+##### Setting near and far plane
+
+If you need custom near and far planes (default to 50 and 2000, respectively), e.g. when you have really small or really large 3D models, you can either set the near and far plane for all images in the `info.json` file by defining `nearPlane` and `farPlane` as floats on the root level (same level as the image entries), or you define `nearPlane` and `farPlane` for an image individually. If you have set near and far plane on the root level they will be used in case that an image doesn't define custom values. If you don't define them, they default to 50 and 2000.
+
+In case that you are using the Python Script to load data, you can return the near and far plane in the dict. Otherwise the same default values as above will be used.
 
 #### Ground truth file
 
@@ -67,6 +71,8 @@ The Python data loader expects your Python script to have these functions:
 "K": [fx, 0, cx, 0, fy, cy, 0, 0, 1]
 }
 ```
+
+You can also return `nearPlane` and `farPlane` for each image. If you don't, they default to 50 and 2000. In case that you have really small or really large images it might be necessary to set the near and far plane to smaller or larger values, respectively.
 
 `load_object_models(object_models_path)` is expected to return a list of (Python) dicts which look like this:
 
