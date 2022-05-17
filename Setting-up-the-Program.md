@@ -18,7 +18,17 @@ Open up the settings and select Load & Save:
 
 #### Camera info file
 
-The JSON data loader expects a `info.json` _in_ the images folder. It has to conform to the following format:
+The JSON data loader expects a `info.json` _in_ the images folder, so like this
+
+```
+images_dir
+    0001.jpg
+    0002.jpg
+    ...
+    info.json
+```
+
+ It has to conform to the following format:
 
 ```
 {
