@@ -30,7 +30,7 @@ If you need custom near and far planes (default to 50 and 2000, respectively), e
 
 In case that you are using the Python Script to load data, you can return the near and far plane in the dict. Otherwise the same default values as above will be used.
 
-#### Ground truth file
+#### Ground truth file (i.e. the file where you store the poses to)
 
 The JSON data loader expects the ground truth file to be in JSON format:
 
