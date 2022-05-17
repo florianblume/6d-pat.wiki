@@ -6,7 +6,11 @@ After successfully starting the program, you should be presented with an initial
 
 ## The data loaders
 
-You can choose between the standard JSON data loader which expects a certain format and providing a Python script that loads the data and provides it to the program in a certain format:
+You can choose between
+* the standard JSON data loader which expects a certain format
+* and providing a Python script that loads the data and provides it to the program in a certain format
+
+Open up the settings and select Load & Save:
 
 ![The 6D-PAT settings dialog](https://imgur.com/oTcxsuK.png "The 6D-PAT settings dialog")
 
