@@ -65,7 +65,7 @@ Right now I'm not sure about the rotation matrix but that should be the order. T
 
 ### Python data loader
 
-_Hint:_ Checkout the example T-Less loader in the scripts folder to see what's expected.
+_Hint:_ Checkout the example T-Less loader in the `src/scripts` folder to see what's expected.
 
 _Hint 2:_ If your script can't find certain packages try to add them using `sys.path.append`. On my system the wrong interpreter was used (Ubuntu's default and not my Anaconda), so I simply installed python again using `apt-get install pyhon3` which did the trick for importing packages like `yaml`. Just try to append the paths to the packages or let me know if you have any other idea.
 
