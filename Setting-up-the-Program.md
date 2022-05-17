@@ -38,6 +38,8 @@ images_dir
 }
 ```
 
+where `fx`, `fy`, `cx`, `cy` are the usual camera parameters.
+
 ##### Setting near and far plane
 
 If you need custom near and far planes (default to 50 and 2000, respectively), e.g. when you have really small or really large 3D models, you can either set the near and far plane for all images in the `info.json` file by defining `nearPlane` and `farPlane` as floats on the root level (same level as the image entries), or you define `nearPlane` and `farPlane` for an image individually. If you have set near and far plane on the root level they will be used in case that an image doesn't define custom values. If you don't define them, they default to 50 and 2000.
