@@ -132,4 +132,6 @@ Depending on the dataset you have, the program should now look a bit like this:
 
 ![6D-PAT with loaded images](https://imgur.com/RVV9fKf.png "6D-PAT with loaded images")
 
+You can now continue with the [steps to recover a pose](https://github.com/florianblume/6d-pat/wiki/Recovering-Poses)!
+
 Disclaimer: Object models and images are from the [T-Less dataset](http://cmp.felk.cvut.cz/t-less/).
