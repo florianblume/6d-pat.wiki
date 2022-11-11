@@ -17,7 +17,11 @@ and then
 
     docker run -ti --rm -e DISPLAY=$DISPLAY -v /tmp/.X11-unix/:/tmp/.X11-unix -v /dev/dri/card0:/dev/dri/card0 florianblume/6dpat /6DPAT
 
-You might have to adjust the mounted volumes for the 3D graphics to work, this is what worked for me on Ubuntu 20.04. Don't forget to mount any data directories to Docker.
+You might have to adjust the mounted volumes for the 3D graphics to work, this is what worked for me on Ubuntu 20.04. It's probably best if you also mount your home directory since Qt stores program settings there and you probably have your data directory under home,too, which means you can access it when mounting your home directory. The home directory in the container is `/root` so the command could look like the following: 
+
+    docker run -ti --rm -e DISPLAY=$DISPLAY -v /tmp/.X11-unix/:/tmp/.X11-unix -v /dev/dri/card0:/dev/dri/card0 -v /home/[your username]:/root florianblume/6dpat /6DPAT
+
+This should persist program settings and you can select your data directories.
 
 ## Building the Program Yourself
 
